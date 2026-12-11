@@ -1,0 +1,7 @@
+streamlit>=1.50
+pypdf>=4.0
+numpy>=1.26
+python-dotenv>=1.0
+anthropic>=0.40
+# 의미 검색(선택). 빼면 키워드 검색만으로 동작합니다.
+sentence-transformers>=3.0

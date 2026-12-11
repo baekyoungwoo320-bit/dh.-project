@@ -1,0 +1,10 @@
+{
+  "id": "456d0eeb3902",
+  "title": "영어 글쓰기",
+  "subject": "ENGL310",
+  "num_pages": 129,
+  "num_chunks": 260,
+  "embedding_model": "intfloat/multilingual-e5-small",
+  "created_at": "2026-12-11T02:36:45+00:00",
+  "updated_at": "2026-12-11T02:36:45+00:00"
+}
